@@ -1,0 +1,9 @@
+﻿Task ID,Task Name,Start Date,End Date,Duration,Progress,Predecessor,Notes
+1,1. Planning Prévisionnel,2026-11-09,2026-12-13,35 days,0,,Planning initial
+2,Analyse UML (Prévisionnel),2026-11-09,2026-11-29,21 days,0,,3 semaines prévues
+3,Création du projet (Prévisionnel),2026-11-30,2026-12-06,7 days,0,2FS,1 semaine prévue
+4,Test final (Prévisionnel),2026-12-07,2026-12-13,7 days,0,3FS,1 semaine prévue
+5,2. Planning Réel,2026-11-09,2026-12-13,35 days,80,,Déroulement effectif
+6,Analyse UML (Réel),2026-11-09,2026-12-06,28 days,100,,+1 semaine de retard
+7,Création du projet (Réel),2026-12-07,2026-12-13,7 days,100,6FS,Décalée d'une semaine
+8,[ANNULÉ] Test final (Manque de temps),2026-12-13,2026-12-13,0 days,0,7FS,Annulé par manque de temps
